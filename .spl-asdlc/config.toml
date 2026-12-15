@@ -19,6 +19,8 @@ link_fallback = "body-url"
 [review]
 require_up_to_date = false
 angles = []                            # no PR review: a PR merges on its CI
+# Dependabot moves the method's exact pin: the bridge opens its PR's ticket (spec 04 §9).
+ticketless_authors = ["dependabot"]
 
 [release]
 candidate_tag = "spl-asdlc-livela-sandbox-v{version}-rc.{rc}"
