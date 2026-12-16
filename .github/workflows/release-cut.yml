@@ -1,6 +1,6 @@
 name: release-cut
 
-# Set up by spl-asdlc 1.4.1 from docs/setup/examples/release-cut.yml, pinned at v2.2.0 (exact release, moved by Dependabot).
+# Set up by spl-asdlc 1.4.1 from docs/setup/examples/release-cut.yml, pinned at v2.3.0 (exact release, moved by Dependabot).
 
 on:
   workflow_dispatch:
@@ -44,7 +44,7 @@ jobs:
   release:
     permissions:
       contents: read
-    uses: Martin-Rancourt/spl-asdlc/.github/workflows/asdlc-release-cut.yml@v2.2.0
+    uses: Martin-Rancourt/spl-asdlc/.github/workflows/asdlc-release-cut.yml@v2.3.0
     with:
       action: ${{ inputs.action }}
       class: ${{ inputs.class }}
@@ -55,7 +55,7 @@ jobs:
       candidate-tag: spl-asdlc-livela-sandbox-v{version}-rc.{rc}
       release-tag: spl-asdlc-livela-sandbox-v{version}
       spl-asdlc-repository: Martin-Rancourt/spl-asdlc
-      spl-asdlc-version: v2.2.0
+      spl-asdlc-version: v2.3.0
       # The summary names the gate `[release] gate_workflow` of this file
       # sets: no `gate-workflow` to repeat (`doctor` flags one that differs).
       config-file: .spl-asdlc/config.toml

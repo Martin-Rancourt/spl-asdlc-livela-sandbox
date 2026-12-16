@@ -1,6 +1,6 @@
 name: release-gate-auto-rerun
 
-# Set up by spl-asdlc 1.4.1 from docs/setup/examples/release-gate-auto-rerun.yml, pinned at v2.2.0 (exact release, moved by Dependabot).
+# Set up by spl-asdlc 1.4.1 from docs/setup/examples/release-gate-auto-rerun.yml, pinned at v2.3.0 (exact release, moved by Dependabot).
 
 on:
   workflow_run:
@@ -15,4 +15,4 @@ jobs:
     permissions:
       contents: read
       actions: write
-    uses: Martin-Rancourt/spl-asdlc/.github/workflows/asdlc-release-gate-auto-rerun.yml@v2.2.0
+    uses: Martin-Rancourt/spl-asdlc/.github/workflows/asdlc-release-gate-auto-rerun.yml@v2.3.0
