@@ -1,6 +1,6 @@
 name: pr-title
 
-# Set up by spl-asdlc 1.4.1 from docs/setup/examples/pr-title.yml, pinned at v1.4.
+# Set up by spl-asdlc 1.4.1 from docs/setup/examples/pr-title.yml, pinned at v2.3.0 (exact release, moved by Dependabot).
 
 on:
   pull_request:
@@ -16,7 +16,7 @@ permissions: {}
 jobs:
   title:
     permissions: {}
-    uses: Martin-Rancourt/spl-asdlc/.github/workflows/asdlc-pr-title.yml@v1.4
+    uses: Martin-Rancourt/spl-asdlc/.github/workflows/asdlc-pr-title.yml@v2.3.0
     with:
       title: ${{ github.event.pull_request.title }}
       head-ref: ${{ github.event.pull_request.head.ref }}

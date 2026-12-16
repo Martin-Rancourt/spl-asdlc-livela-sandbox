@@ -1,6 +1,6 @@
 name: release-publish
 
-# Set up by spl-asdlc 1.4.1 from docs/setup/examples/release-publish.yml, pinned at v1.4.
+# Set up by spl-asdlc 1.4.1 from docs/setup/examples/release-publish.yml, pinned at v2.3.0 (exact release, moved by Dependabot).
 
 on:
   release:
@@ -33,7 +33,7 @@ jobs:
     permissions:
       contents: read
       actions: read
-    uses: Martin-Rancourt/spl-asdlc/.github/workflows/asdlc-release-publish.yml@v1.4
+    uses: Martin-Rancourt/spl-asdlc/.github/workflows/asdlc-release-publish.yml@v2.3.0
     with:
       stage: verify
       release-tag: ${{ github.event.release.tag_name || inputs.release-tag }}
@@ -76,7 +76,7 @@ jobs:
     permissions:
       contents: read
       actions: read
-    uses: Martin-Rancourt/spl-asdlc/.github/workflows/asdlc-release-publish.yml@v1.4
+    uses: Martin-Rancourt/spl-asdlc/.github/workflows/asdlc-release-publish.yml@v2.3.0
     with:
       stage: close
       release-tag: ${{ github.event.release.tag_name || inputs.release-tag }}
